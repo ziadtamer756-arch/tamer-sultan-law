@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -43,6 +43,12 @@
     <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true" title="تشغيل/كتم النطق الصوتي" data-i18n-attr="title:ui.soundTitle">
       <span class="snd-ico" id="sndIco" aria-hidden="true">🔊</span><span class="lbl" data-i18n="ui.sound">الصوت</span>
     </button>
+    <div class="theme-switch" role="group" aria-label="لون الموقع" data-i18n-attr="aria-label:theme.aria">
+      <button class="sw sw-navy" type="button" data-theme-btn="navy" aria-pressed="true" title="كحلي" data-i18n-attr="title:theme.navy"></button>
+      <button class="sw sw-black" type="button" data-theme-btn="black" aria-pressed="false" title="أسود" data-i18n-attr="title:theme.black"></button>
+      <button class="sw sw-steel" type="button" data-theme-btn="steel" aria-pressed="false" title="رمادي غامق" data-i18n-attr="title:theme.steel"></button>
+      <button class="sw sw-sky" type="button" data-theme-btn="sky" aria-pressed="false" title="أزرق أفتح" data-i18n-attr="title:theme.sky"></button>
+    </div>
     <button class="btn btn-primary btn-sm nav-cta" type="button" data-open-booking data-i18n="ui.book">احجز ميعاد</button>
     <button class="nav-toggle" type="button" id="navToggle" aria-label="فتح القائمة" aria-expanded="false" data-i18n-attr="aria-label:ui.menuAria">
       <span></span><span></span><span></span>
@@ -404,6 +410,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=11"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>

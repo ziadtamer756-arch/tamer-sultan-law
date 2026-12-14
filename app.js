@@ -47,6 +47,11 @@ const I18N = {
     'hero.note': 'استشارات قانونية ومتابعة قضايا في الجنايات والأحوال الشخصية والمدنية، والمنازعات الضريبية والتأمينات.',
     'hero.wa': 'احجز على واتساب',
     'hero.book': 'احجز ميعاد',
+    'theme.aria': 'لون الموقع',
+    'theme.navy': 'كحلي',
+    'theme.black': 'أسود',
+    'theme.steel': 'رمادي غامق',
+    'theme.sky': 'أزرق أفتح',
     'qa.call': 'اتصال',
     'qa.callBtn': '01022110446',
     'qa.wa': 'واتساب',
@@ -234,6 +239,11 @@ const I18N = {
     'hero.note': 'Legal consultations and case follow-up in criminal, family and civil matters, along with tax and social-insurance disputes.',
     'hero.wa': 'Book on WhatsApp',
     'hero.book': 'Book a visit',
+    'theme.aria': 'Site colour',
+    'theme.navy': 'Navy',
+    'theme.black': 'Black',
+    'theme.steel': 'Dark grey',
+    'theme.sky': 'Lighter blue',
     'qa.call': 'Call',
     'qa.callBtn': '01022110446',
     'qa.wa': 'WhatsApp',
@@ -718,6 +728,20 @@ $('#serviceForm') && $('#serviceForm').addEventListener('submit', (e) => {
   toast(t('msg.waOpen'));
 });
 
+/* ---------- colour themes ---------- */
+const THEMES = ['navy', 'black', 'steel', 'sky'];
+function applyTheme(name, persist) {
+  const th = THEMES.indexOf(name) === -1 ? 'navy' : name;
+  document.body.setAttribute('data-theme', th);
+  $$('[data-theme-btn]').forEach(b => {
+    b.setAttribute('aria-pressed', b.getAttribute('data-theme-btn') === th ? 'true' : 'false');
+  });
+  if (persist !== false) store.set('tfs_theme', th);
+}
+$$('[data-theme-btn]').forEach(b => {
+  b.addEventListener('click', () => applyTheme(b.getAttribute('data-theme-btn')));
+});
+
 /* ---------- links, nav, animations ---------- */
 function wireLinks() {
   const link = waLink();
@@ -760,6 +784,8 @@ const io = 'IntersectionObserver' in window
 $$('[data-reveal]').forEach(el => { io ? io.observe(el) : el.classList.add('in'); });
 
 /* ---------- boot ---------- */
+const savedTheme = store.get('tfs_theme');
+applyTheme(savedTheme || 'navy', false);
 const savedLang = store.get('tfs_lang');
 applyLang(savedLang === 'en' ? 'en' : 'ar', false);
 renderSound();
