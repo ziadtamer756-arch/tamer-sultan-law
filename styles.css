@@ -434,8 +434,9 @@ section[id]{scroll-margin-top:78px}
 .qa .btn{padding:.7rem .6rem;font-size:.86rem;border-radius:10px;width:100%}
 .btn-qa{background:rgba(255,255,255,.08);color:#eaf1fb;border-color:rgba(255,255,255,.22)}
 .btn-qa:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.35)}
-@media (max-width:560px){
-  .quick-actions{gap:.5rem}
-  .qa .btn{font-size:.78rem;padding:.65rem .4rem}
-  .qa-label{font-size:.68rem}
+@media (max-width:640px){
+  .quick-actions{grid-template-columns:1fr;gap:.55rem}
+  .qa{gap:.2rem}
+  .qa .btn{font-size:.9rem;padding:.7rem .8rem}
+  .qa-label{font-size:.7rem}
 }
