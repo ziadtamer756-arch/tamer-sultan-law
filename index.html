@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تامر فتحي سلطان | محامي — الباجور، المنوفية</title>
-<meta name="description" content="تامر فتحي سلطان — محامي في الباجور، المنوفية. قضايا جنائية وأحوال شخصية ومدنية، ومنازعات ضريبية وتأمينات. احجز استشارة أو تواصل واتساب.">
-<meta property="og:title" content="الأستاذ تامر فتحي سلطان | محامي">
-<meta property="og:description" content="استشارات قانونية وحجز مواعيد — تواصل واتساب أو احجز ميعاد أونلاين.">
+<title data-i18n="meta.title">تامر فتحي سلطان | محامي — كوم الضبع، المنوفية</title>
+<meta name="description" data-i18n-attr="content:meta.desc" content="تامر فتحي سلطان — محامي بخبرة أكثر من 22 سنة في كوم الضبع، المنوفية. قضايا جنائية وأحوال شخصية ومدنية، ومنازعات ضريبية وتأمينات. احجز استشارة أو تواصل واتساب.">
+<meta property="og:title" data-i18n-attr="content:meta.ogtitle" content="الأستاذ تامر فتحي سلطان | محامي">
+<meta property="og:description" data-i18n-attr="content:meta.ogdesc" content="استشارات قانونية وحجز مواعيد — تواصل واتساب أو احجز ميعاد أونلاين.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#101012">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1a2b'/%3E%3Cg fill='none' stroke='%23c9a34a' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 16v30'/%3E%3Cpath d='M20 50h24'/%3E%3Cpath d='M14 24h36'/%3E%3Cpath d='M14 24l-6 12h12z'/%3E%3Cpath d='M50 24l-6 12h12z'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="theme-color" content="#0a1526">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a1526'/%3E%3Cg fill='none' stroke='%234f92e6' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 16v30'/%3E%3Cpath d='M20 50h24'/%3E%3Cpath d='M14 24h36'/%3E%3Cpath d='M14 24l-6 12h12z'/%3E%3Cpath d='M50 24l-6 12h12z'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
@@ -21,25 +21,29 @@
 <header class="site-header" id="top">
   <div class="wrap header-inner">
     <a class="brand" href="#top">
-      <img class="brand-logo" src="assets/logo-gold.png" alt="تامر فتحي سلطان — محامي">
+      <img class="brand-logo" src="assets/logo-gold.png" alt="تامر فتحي سلطان — محامي" data-i18n-attr="alt:brand.alt">
       <span class="brand-text">
-        <strong>تامر فتحي سلطان</strong>
-        <small>محامي</small>
+        <strong data-i18n="brand.name">تامر فتحي سلطان</strong>
+        <small data-i18n="brand.role">محامي</small>
       </span>
     </a>
-    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
-      <a href="#about">نبذة</a>
-      <a href="#quotes">مبادئ قانونية</a>
-      <a href="#practice">التخصصات</a>
-      <a href="#services">الخدمات</a>
-      <a href="#hours">المواعيد</a>
-      <a href="#contact">تواصل</a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية" data-i18n-attr="aria-label:nav.label">
+      <a href="#about" data-i18n="nav.about">نبذة</a>
+      <a href="#quotes" data-i18n="nav.quotes">مبادئ قانونية</a>
+      <a href="#practice" data-i18n="nav.practice">التخصصات</a>
+      <a href="#courts" data-i18n="nav.courts">المحاكم</a>
+      <a href="#services" data-i18n="nav.services">الخدمات</a>
+      <a href="#hours" data-i18n="nav.hours">المواعيد</a>
+      <a href="#contact" data-i18n="nav.contact">تواصل</a>
     </nav>
-    <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true" title="تشغيل/كتم النطق الصوتي">
-      <span class="snd-ico" id="sndIco" aria-hidden="true">🔊</span><span class="lbl">الصوت</span>
+    <button class="lang-toggle" id="langToggle" type="button" aria-label="تغيير اللغة" data-i18n-attr="aria-label:ui.langAria">
+      <span id="langLabel">EN</span>
     </button>
-    <button class="btn btn-gold btn-sm nav-cta" type="button" data-open-booking>احجز ميعاد</button>
-    <button class="nav-toggle" type="button" id="navToggle" aria-label="فتح القائمة" aria-expanded="false">
+    <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true" title="تشغيل/كتم النطق الصوتي" data-i18n-attr="title:ui.soundTitle">
+      <span class="snd-ico" id="sndIco" aria-hidden="true">🔊</span><span class="lbl" data-i18n="ui.sound">الصوت</span>
+    </button>
+    <button class="btn btn-primary btn-sm nav-cta" type="button" data-open-booking data-i18n="ui.book">احجز ميعاد</button>
+    <button class="nav-toggle" type="button" id="navToggle" aria-label="فتح القائمة" aria-expanded="false" data-i18n-attr="aria-label:ui.menuAria">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -50,26 +54,26 @@
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow">مكتب محاماة</p>
-        <h1>تامر فتحي سلطان</h1>
-        <p class="hero-sub">محامي — الباجور، المنوفية</p>
-        <p class="hero-note">استشارات قانونية ومتابعة قضايا في الجنايات والأحوال الشخصية والمدنية، والمنازعات الضريبية والتأمينات.</p>
+        <p class="eyebrow" data-i18n="hero.eyebrow">مكتب محاماة</p>
+        <h1 data-i18n="brand.name">تامر فتحي سلطان</h1>
+        <p class="hero-sub" data-i18n="hero.sub">محامي — كوم الضبع، المنوفية</p>
+        <p class="hero-note" data-i18n="hero.note">استشارات قانونية ومتابعة قضايا في الجنايات والأحوال الشخصية والمدنية، والمنازعات الضريبية والتأمينات.</p>
         <div class="hero-actions">
           <a class="btn btn-wa" id="waHero" href="#" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true" class="wa-ico"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.19-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.69 8.23-8.23 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81s-.39-.13-.56.13-.64.8-.79.97-.29.19-.54.06a6.7 6.7 0 0 1-1.97-1.21 7.4 7.4 0 0 1-1.37-1.7c-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43s.17-.25.25-.41.04-.31-.02-.43-.56-1.34-.76-1.83c-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31s-.85.83-.85 2.03.87 2.36 1 2.52 1.72 2.63 4.17 3.69c.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.18s.21-1.08.15-1.18-.22-.16-.47-.28"/></svg>
-            احجز على واتساب
+            <span data-i18n="hero.wa">احجز على واتساب</span>
           </a>
-          <button class="btn btn-gold" type="button" data-open-booking>احجز ميعاد</button>
+          <button class="btn btn-primary" type="button" data-open-booking data-i18n="hero.book">احجز ميعاد</button>
         </div>
         <ul class="hero-points">
-          <li>استشارة مباشرة على واتساب</li>
-          <li>حجز ميعاد في دقيقة</li>
-          <li>متابعة القضية خطوة بخطوة</li>
+          <li data-i18n="hero.p1">أكثر من 22 سنة خبرة</li>
+          <li data-i18n="hero.p2">شبين الكوم والاستئناف والنقض</li>
+          <li data-i18n="hero.p3">استشارة مباشرة على واتساب</li>
         </ul>
       </div>
       <div class="hero-visual" data-reveal>
         <figure class="hero-photo">
-          <img src="assets/hero.jpg" alt="تامر فتحي سلطان — محامي">
+          <img src="assets/hero.jpg" alt="تامر فتحي سلطان — محامي" data-i18n-attr="alt:brand.alt">
         </figure>
       </div>
     </div>
@@ -78,24 +82,25 @@
   <section class="section" id="about">
     <div class="wrap about-grid">
       <div class="about-copy" data-reveal>
-        <p class="eyebrow gold">نبذة</p>
-        <h2>عن المكتب</h2>
-        <p>تامر فتحي سلطان، محامٍ من الباجور بمحافظة المنوفية، ويعمل في القضايا الجنائية والأحوال الشخصية والقضايا المدنية، إلى جانب المنازعات الضريبية ومنازعات التأمينات.</p>
-        <p>الفكرة بسيطة: تفهم موقفك القانوني بلغة واضحة، وتعرف خطوتك الجاية قبل ما تبدأ، وتتابع قضيتك أول بأول.</p>
+        <p class="eyebrow" data-i18n="about.eyebrow">نبذة</p>
+        <h2 data-i18n="about.title">عن المكتب</h2>
+        <p data-i18n="about.p1">تامر فتحي سلطان، محامٍ من قرية كوم الضبع بمحافظة المنوفية، وله خبرة أكثر من 22 سنة في القضايا الجنائية والأحوال الشخصية والقضايا المدنية، إلى جانب المنازعات الضريبية ومنازعات التأمينات.</p>
+        <p data-i18n="about.p2">الفكرة بسيطة: تفهم موقفك القانوني بلغة واضحة، وتعرف خطوتك الجاية قبل ما تبدأ، وتتابع قضيتك أول بأول.</p>
         <ul class="checks">
-          <li><span class="tick" aria-hidden="true">✓</span> قضايا جنائية وأحوال شخصية ومدنية</li>
-          <li><span class="tick" aria-hidden="true">✓</span> منازعات ضريبية وتأمينات</li>
-          <li><span class="tick" aria-hidden="true">✓</span> المكتب في الباجور، المنوفية</li>
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-i18n="about.c1">أكثر من 22 سنة خبرة</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-i18n="about.c2">قضايا جنائية وأحوال شخصية ومدنية</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-i18n="about.c3">منازعات ضريبية وتأمينات</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-i18n="about.c4">ترافع أمام محاكم شبين الكوم والاستئناف والنقض</span></li>
         </ul>
       </div>
       <aside class="about-card" data-reveal data-delay="1">
         <figure class="about-photo">
-          <img src="assets/about.jpg" alt="تامر فتحي سلطان">
+          <img src="assets/about.jpg" alt="تامر فتحي سلطان" data-i18n-attr="alt:brand.name">
         </figure>
         <div class="about-card-body">
-          <p class="about-card-name">تامر فتحي سلطان</p>
-          <p class="about-card-role">محامي — الباجور، المنوفية</p>
-          <button class="btn btn-outline btn-block" type="button" data-open-booking>احجز استشارة</button>
+          <p class="about-card-name" data-i18n="brand.name">تامر فتحي سلطان</p>
+          <p class="about-card-role" data-i18n="hero.sub">محامي — كوم الضبع، المنوفية</p>
+          <button class="btn btn-outline btn-block" type="button" data-open-booking data-i18n="about.cta">احجز استشارة</button>
         </div>
       </aside>
     </div>
@@ -104,30 +109,30 @@
   <section class="section section-alt" id="quotes">
     <div class="wrap">
       <div class="section-head" data-reveal>
-        <p class="eyebrow gold">مبادئ قانونية</p>
-        <h2>مبادئ عامة</h2>
-        <p class="section-sub">جمل قانونية عامة، تقدر تسمعها بصوت مسموع من الزرار جنب كل جملة.</p>
+        <p class="eyebrow" data-i18n="quotes.eyebrow">مبادئ قانونية</p>
+        <h2 data-i18n="quotes.title">مبادئ عامة</h2>
+        <p class="section-sub" data-i18n="quotes.sub">جمل قانونية عامة، تقدر تسمعها بصوت مسموع من الزرار جنب كل جملة.</p>
       </div>
       <div class="quotes-grid">
         <article class="quote" data-reveal>
-          <p class="quote-text" data-speak>الأصل براءة الذمة.</p>
-          <div class="quote-foot"><span class="quote-tag">مبدأ قانوني</span>
-            <button class="speak-btn" type="button" data-speak-btn><span aria-hidden="true">🔈</span> اسمع</button></div>
+          <p class="quote-text" data-speak data-i18n="q1">الأصل براءة الذمة.</p>
+          <div class="quote-foot"><span class="quote-tag" data-i18n="q.tag">مبدأ قانوني</span>
+            <button class="speak-btn" type="button" data-speak-btn><span aria-hidden="true">🔈</span> <span data-i18n="ui.listen">اسمع</span></button></div>
         </article>
         <article class="quote" data-reveal data-delay="1">
-          <p class="quote-text" data-speak>لا جريمة ولا عقوبة إلا بنص.</p>
-          <div class="quote-foot"><span class="quote-tag">مبدأ قانوني</span>
-            <button class="speak-btn" type="button" data-speak-btn><span aria-hidden="true">🔈</span> اسمع</button></div>
+          <p class="quote-text" data-speak data-i18n="q2">لا جريمة ولا عقوبة إلا بنص.</p>
+          <div class="quote-foot"><span class="quote-tag" data-i18n="q.tag">مبدأ قانوني</span>
+            <button class="speak-btn" type="button" data-speak-btn><span aria-hidden="true">🔈</span> <span data-i18n="ui.listen">اسمع</span></button></div>
         </article>
         <article class="quote" data-reveal data-delay="2">
-          <p class="quote-text" data-speak>العقد شريعة المتعاقدين.</p>
-          <div class="quote-foot"><span class="quote-tag">مبدأ قانوني</span>
-            <button class="speak-btn" type="button" data-speak-btn><span aria-hidden="true">🔈</span> اسمع</button></div>
+          <p class="quote-text" data-speak data-i18n="q3">العقد شريعة المتعاقدين.</p>
+          <div class="quote-foot"><span class="quote-tag" data-i18n="q.tag">مبدأ قانوني</span>
+            <button class="speak-btn" type="button" data-speak-btn><span aria-hidden="true">🔈</span> <span data-i18n="ui.listen">اسمع</span></button></div>
         </article>
         <article class="quote" data-reveal data-delay="3">
-          <p class="quote-text" data-speak>من استعجل الشيء قبل أوانه عوقب بحرمانه.</p>
-          <div class="quote-foot"><span class="quote-tag">قاعدة فقهية</span>
-            <button class="speak-btn" type="button" data-speak-btn><span aria-hidden="true">🔈</span> اسمع</button></div>
+          <p class="quote-text" data-speak data-i18n="q4">من استعجل الشيء قبل أوانه عوقب بحرمانه.</p>
+          <div class="quote-foot"><span class="quote-tag" data-i18n="q.tag2">قاعدة فقهية</span>
+            <button class="speak-btn" type="button" data-speak-btn><span aria-hidden="true">🔈</span> <span data-i18n="ui.listen">اسمع</span></button></div>
         </article>
       </div>
     </div>
@@ -136,86 +141,118 @@
   <section class="section" id="practice">
     <div class="wrap">
       <div class="section-head" data-reveal>
-        <p class="eyebrow gold">التخصصات</p>
-        <h2>أنواع الخدمات القانونية</h2>
-        <p class="section-sub">البنود دي مبدئية — تتأكد وتتظبط من الأستاذ تامر.</p>
+        <p class="eyebrow" data-i18n="practice.eyebrow">التخصصات</p>
+        <h2 data-i18n="practice.title">أنواع الخدمات القانونية</h2>
+        <p class="section-sub" data-i18n="practice.sub">البنود دي مبدئية — تتأكد وتتظبط من الأستاذ تامر.</p>
       </div>
       <div class="cards">
-        <article class="card" data-reveal><div class="card-ico" aria-hidden="true">⚖️</div><h3>القضايا الجنائية</h3><p>الدفاع أمام المحاكم ومتابعة إجراءات التحقيق.</p></article>
-        <article class="card" data-reveal data-delay="1"><div class="card-ico" aria-hidden="true">👨‍👩‍👧</div><h3>الأحوال الشخصية</h3><p>قضايا الأسرة: نفقة، حضانة، طلاق، وميراث.</p></article>
-        <article class="card" data-reveal data-delay="2"><div class="card-ico" aria-hidden="true">🏛️</div><h3>القضايا المدنية</h3><p>المنازعات المدنية والمطالبات والتعويضات.</p></article>
-        <article class="card" data-reveal data-delay="3"><div class="card-ico" aria-hidden="true">📊</div><h3>المنازعات الضريبية</h3><p>الطعن على قرارات الضرائب وتسوية المنازعات.</p></article>
-        <article class="card" data-reveal data-delay="4"><div class="card-ico" aria-hidden="true">🛡️</div><h3>التأمينات</h3><p>منازعات التأمينات الاجتماعية والمعاشات.</p></article>
+        <article class="card" data-reveal><div class="card-ico" aria-hidden="true">⚖️</div><h3 data-i18n="p1.t">القضايا الجنائية</h3><p data-i18n="p1.d">الدفاع أمام المحاكم ومتابعة إجراءات التحقيق.</p></article>
+        <article class="card" data-reveal data-delay="1"><div class="card-ico" aria-hidden="true">👨‍👩‍👧</div><h3 data-i18n="p2.t">الأحوال الشخصية</h3><p data-i18n="p2.d">قضايا الأسرة: نفقة، حضانة، طلاق، وميراث.</p></article>
+        <article class="card" data-reveal data-delay="2"><div class="card-ico" aria-hidden="true">🏛️</div><h3 data-i18n="p3.t">القضايا المدنية</h3><p data-i18n="p3.d">المنازعات المدنية والمطالبات والتعويضات.</p></article>
+        <article class="card" data-reveal data-delay="3"><div class="card-ico" aria-hidden="true">📊</div><h3 data-i18n="p4.t">المنازعات الضريبية</h3><p data-i18n="p4.d">الطعن على قرارات الضرائب وتسوية المنازعات.</p></article>
+        <article class="card" data-reveal data-delay="4"><div class="card-ico" aria-hidden="true">🛡️</div><h3 data-i18n="p5.t">التأمينات</h3><p data-i18n="p5.d">منازعات التأمينات الاجتماعية والمعاشات.</p></article>
       </div>
     </div>
   </section>
 
-  <section class="section section-alt" id="services">
+  <section class="section section-alt" id="courts">
     <div class="wrap">
       <div class="section-head" data-reveal>
-        <p class="eyebrow gold">الخدمات</p>
-        <h2>إيه اللي بنقدّمه</h2>
-        <p class="section-sub">قايمة الخدمات مؤقتة لحد ما توصل التفاصيل.</p>
+        <p class="eyebrow" data-i18n="courts.eyebrow">المحاكم</p>
+        <h2 data-i18n="courts.title">الترافع أمام المحاكم</h2>
+        <p class="section-sub" data-i18n="courts.sub">بيشتغل في كل المحاكم، ودي أبرزها:</p>
+      </div>
+      <div class="courts">
+        <article class="court" data-reveal>
+          <span class="court-ico" aria-hidden="true">🏛️</span>
+          <h3 data-i18n="courts.c1">محكمة شبين الكوم</h3>
+          <p data-i18n="courts.c1d">الترافع في القضايا المدنية والجنائية والأحوال الشخصية.</p>
+        </article>
+        <article class="court" data-reveal data-delay="1">
+          <span class="court-ico" aria-hidden="true">📜</span>
+          <h3 data-i18n="courts.c2">محاكم الاستئناف</h3>
+          <p data-i18n="courts.c2d">الطعن على الأحكام أمام محكمة الاستئناف.</p>
+        </article>
+        <article class="court" data-reveal data-delay="2">
+          <span class="court-ico" aria-hidden="true">⚖️</span>
+          <h3 data-i18n="courts.c3">محكمة النقض</h3>
+          <p data-i18n="courts.c3d">الطعن بالنقض أمام محكمة النقض.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="services.eyebrow">الخدمات</p>
+        <h2 data-i18n="services.title">إيه اللي بنقدّمه</h2>
+        <p class="section-sub" data-i18n="services.sub">قايمة الخدمات مؤقتة لحد ما توصل التفاصيل.</p>
       </div>
       <div class="services">
-        <div class="service" data-reveal><h3>استشارة قانونية</h3><p>تعرف موقفك القانوني وخياراتك قبل أي خطوة.</p></div>
-        <div class="service" data-reveal data-delay="1"><h3>متابعة قضية</h3><p>تمثيل ومتابعة القضية أمام المحاكم.</p></div>
-        <div class="service" data-reveal data-delay="2"><h3>مذكرة وطلب قانوني</h3><p>تحرير المذكرات والطلبات والإخطارات.</p></div>
-        <div class="service" data-reveal data-delay="3"><h3>تسوية ودية</h3><p>محاولة الحل قبل التصعيد للقضاء.</p></div>
+        <div class="service" data-reveal><h3 data-i18n="s1.t">استشارة قانونية</h3><p data-i18n="s1.d">تعرف موقفك القانوني وخياراتك قبل أي خطوة.</p></div>
+        <div class="service" data-reveal data-delay="1"><h3 data-i18n="s2.t">متابعة قضية</h3><p data-i18n="s2.d">تمثيل ومتابعة القضية أمام المحاكم.</p></div>
+        <div class="service" data-reveal data-delay="2"><h3 data-i18n="s3.t">مذكرة وطلب قانوني</h3><p data-i18n="s3.d">تحرير المذكرات والطلبات والإخطارات.</p></div>
+        <div class="service" data-reveal data-delay="3"><h3 data-i18n="s4.t">تسوية ودية</h3><p data-i18n="s4.d">محاولة الحل قبل التصعيد للقضاء.</p></div>
       </div>
       <div class="cta-strip" data-reveal>
-        <p>محتاج تستشير؟ احجز ميعاد أو كلّمنا على واتساب.</p>
+        <p data-i18n="services.cta">محتاج تستشير؟ احجز ميعاد أو كلّمنا على واتساب.</p>
         <div class="cta-strip-actions">
-          <button class="btn btn-gold" type="button" data-open-booking>احجز ميعاد</button>
-          <a class="btn btn-wa-ghost" id="waStrip" href="#" rel="noopener">واتساب</a>
+          <button class="btn btn-primary" type="button" data-open-booking data-i18n="ui.book">احجز ميعاد</button>
+          <a class="btn btn-wa-ghost" id="waStrip" href="#" rel="noopener" data-i18n="services.wa">واتساب</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="hours">
+  <section class="section section-alt" id="hours">
     <div class="wrap hours-grid">
       <div data-reveal>
-        <p class="eyebrow gold">المواعيد</p>
-        <h2>مواعيد العمل</h2>
-        <p class="section-sub">الاستشارات والزيارات بموعد مسبق، والتفاصيل على واتساب.</p>
+        <p class="eyebrow" data-i18n="hours.eyebrow">المواعيد</p>
+        <h2 data-i18n="hours.title">مواعيد العمل</h2>
+        <p class="section-sub" data-i18n="hours.sub">الاستشارات والزيارات بموعد مسبق، والتفاصيل على واتساب.</p>
       </div>
       <table class="hours-table" data-reveal data-delay="1">
         <tbody>
-          <tr><th>الاستشارات</th><td>بموعد مسبق</td></tr>
-          <tr><th>الزيارات والمواعيد</th><td>بموعد مسبق</td></tr>
-          <tr><th>الحجز</th><td>واتساب أو نموذج الموقع</td></tr>
+          <tr><th data-i18n="hours.row1th">مواعيد العمل</th><td data-i18n="hours.row1td">من 5 إلى 9 مساءً</td></tr>
+          <tr><th data-i18n="hours.row2th">الخميس</th><td data-i18n="hours.row2td">أجازة</td></tr>
+          <tr><th data-i18n="hours.row3th">الحجز</th><td data-i18n="hours.row3td">واتساب أو نموذج الموقع</td></tr>
         </tbody>
       </table>
     </div>
   </section>
 
-  <section class="section section-alt" id="contact">
+  <section class="section" id="contact">
     <div class="wrap">
       <div class="section-head" data-reveal>
-        <p class="eyebrow gold">تواصل</p>
-        <h2>بيانات التواصل</h2>
+        <p class="eyebrow" data-i18n="contact.eyebrow">تواصل</p>
+        <h2 data-i18n="contact.title">بيانات التواصل</h2>
       </div>
       <div class="contact-grid">
         <a class="contact-card" id="waContact" href="#" rel="noopener" data-reveal>
           <span class="contact-ico" aria-hidden="true">💬</span>
-          <span class="contact-label">واتساب</span>
+          <span class="contact-label" data-i18n="contact.wa">واتساب</span>
           <span class="contact-value" dir="ltr">01097350227</span>
         </a>
         <a class="contact-card" id="telContact" href="tel:+201002973474" data-reveal data-delay="1">
           <span class="contact-ico" aria-hidden="true">📞</span>
-          <span class="contact-label">تليفون</span>
+          <span class="contact-label" data-i18n="contact.tel">تليفون</span>
           <span class="contact-value" dir="ltr">01002973474</span>
         </a>
-        <div class="contact-card" data-reveal data-delay="2">
-          <span class="contact-ico" aria-hidden="true">📍</span>
-          <span class="contact-label">العنوان</span>
-          <span class="contact-value">الباجور، المنوفية</span>
-        </div>
+        <a class="contact-card" id="mailContact" href="mailto:ziadtamer756@gmail.com" data-reveal data-delay="2">
+          <span class="contact-ico" aria-hidden="true">✉️</span>
+          <span class="contact-label" data-i18n="contact.email">البريد الإلكتروني</span>
+          <span class="contact-value" dir="ltr">ziadtamer756@gmail.com</span>
+        </a>
         <div class="contact-card" data-reveal data-delay="3">
+          <span class="contact-ico" aria-hidden="true">📍</span>
+          <span class="contact-label" data-i18n="contact.addrLabel">العنوان</span>
+          <span class="contact-value" data-i18n="contact.addr">قرية كوم الضبع، أمام مسجد الفتوح — المنوفية</span>
+        </div>
+        <div class="contact-card" data-reveal data-delay="4">
           <span class="contact-ico" aria-hidden="true">🗓️</span>
-          <span class="contact-label">حجز ميعاد</span>
-          <span class="contact-value">من الموقع أو واتساب</span>
+          <span class="contact-label" data-i18n="contact.bookLabel">حجز ميعاد</span>
+          <span class="contact-value" data-i18n="contact.bookValue">من الموقع أو واتساب</span>
         </div>
       </div>
     </div>
@@ -225,13 +262,13 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="footer-brand">
-      <img class="footer-logo" src="assets/logo-white.png" alt="تامر فتحي سلطان — محامي">
+      <img class="footer-logo" src="assets/logo-white.png" alt="تامر فتحي سلطان — محامي" data-i18n-attr="alt:brand.alt">
       <div>
-        <strong>تامر فتحي سلطان</strong>
-        <p>محامي — الباجور، المنوفية</p>
+        <strong data-i18n="brand.name">تامر فتحي سلطان</strong>
+        <p data-i18n="hero.sub">محامي — كوم الضبع، المنوفية</p>
       </div>
     </div>
-    <p class="footer-copy">© <span id="year">2026</span> جميع الحقوق محفوظة.</p>
+    <p class="footer-copy">© <span id="year">2026</span> <span data-i18n="footer.rights">جميع الحقوق محفوظة.</span></p>
   </div>
 </footer>
 
@@ -241,56 +278,56 @@
 
 <div class="modal" id="welcomeModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
   <div class="modal-card">
-    <button class="modal-x" type="button" data-close="welcomeModal" aria-label="إغلاق">×</button>
-    <p class="eyebrow gold">أهلاً بيك</p>
-    <h2 id="welcomeTitle">عرّفنا بنفسك</h2>
-    <p class="modal-sub">سيب اسمك ورقمك ونبقى على تواصل لو احتجت أي حاجة قانونية.</p>
+    <button class="modal-x" type="button" data-close="welcomeModal" aria-label="إغلاق" data-i18n-attr="aria-label:ui.close">×</button>
+    <p class="eyebrow" data-i18n="welcome.eyebrow">أهلاً بيك</p>
+    <h2 id="welcomeTitle" data-i18n="welcome.title">عرّفنا بنفسك</h2>
+    <p class="modal-sub" data-i18n="welcome.sub">سيب اسمك ورقمك ونبقى على تواصل لو احتجت أي حاجة قانونية.</p>
     <form id="welcomeForm" novalidate>
-      <label class="field"><span>الاسم</span>
-        <input type="text" name="name" id="wName" autocomplete="name" placeholder="اسمك الكريم" required></label>
-      <label class="field"><span>رقم الموبايل</span>
+      <label class="field"><span data-i18n="form.name">الاسم</span>
+        <input type="text" name="name" id="wName" autocomplete="name" placeholder="اسمك الكريم" required data-i18n-attr="placeholder:form.namePh"></label>
+      <label class="field"><span data-i18n="form.phone">رقم الموبايل</span>
         <input type="tel" name="phone" id="wPhone" inputmode="tel" dir="ltr" autocomplete="tel" placeholder="01xxxxxxxxx" required></label>
       <input type="text" name="website" data-honeypot tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
       <label class="consent"><input type="checkbox" id="wConsent" required>
-        <span>موافق إن اسمي ورقمي يتحفظوا للتواصل وحجز المواعيد فقط. البيانات بيشوفها مكتب المحامي بس، ومش بتتشارك مع أي طرف تاني.</span></label>
+        <span data-i18n="form.consent">موافق إن اسمي ورقمي يتحفظوا للتواصل وحجز المواعيد فقط. البيانات بيشوفها مكتب المحامي بس، ومش بتتشارك مع أي طرف تاني.</span></label>
       <p class="form-error" id="welcomeError" role="alert"></p>
-      <button class="btn btn-gold btn-block" type="submit" id="welcomeSubmit">تسجيل</button>
-      <button class="link-btn" type="button" data-close="welcomeModal">بعدين</button>
+      <button class="btn btn-primary btn-block" type="submit" id="welcomeSubmit" data-i18n="form.submit">تسجيل</button>
+      <button class="link-btn" type="button" data-close="welcomeModal" data-i18n="form.later">بعدين</button>
     </form>
     <div class="form-success" id="welcomeSuccess" hidden>
-      <p class="big">تم التسجيل ✓</p>
-      <p>شكراً <span id="welcomeName">—</span>، وصلنا بياناتك.</p>
-      <button class="btn btn-outline btn-block" type="button" data-open-booking>احجز ميعاد دلوقتي</button>
+      <p class="big" data-i18n="welcome.okTitle">تم التسجيل ✓</p>
+      <p><span data-i18n="welcome.okThanks">شكراً</span> <span id="welcomeName">—</span><span data-i18n="welcome.okTail">، وصلنا بياناتك.</span></p>
+      <button class="btn btn-outline btn-block" type="button" data-open-booking data-i18n="welcome.okCta">احجز ميعاد دلوقتي</button>
     </div>
   </div>
 </div>
 
 <div class="modal" id="bookingModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
   <div class="modal-card">
-    <button class="modal-x" type="button" data-close="bookingModal" aria-label="إغلاق">×</button>
-    <p class="eyebrow gold">حجز ميعاد</p>
-    <h2 id="bookingTitle">احجز ميعاد استشارة</h2>
+    <button class="modal-x" type="button" data-close="bookingModal" aria-label="إغلاق" data-i18n-attr="aria-label:ui.close">×</button>
+    <p class="eyebrow" data-i18n="booking.eyebrow">حجز ميعاد</p>
+    <h2 id="bookingTitle" data-i18n="booking.title">احجز ميعاد استشارة</h2>
     <form id="bookingForm" novalidate>
       <div class="field-row">
-        <label class="field"><span>اليوم</span><input type="date" name="day" id="bDay" required></label>
-        <label class="field"><span>الساعة</span><select name="time" id="bTime" required></select></label>
+        <label class="field"><span data-i18n="form.day">اليوم</span><input type="date" name="day" id="bDay" required></label>
+        <label class="field"><span data-i18n="form.time">الساعة</span><select name="time" id="bTime" required></select></label>
       </div>
-      <label class="field"><span>الاسم</span>
-        <input type="text" name="name" id="bName" autocomplete="name" placeholder="اسمك الكريم" required></label>
-      <label class="field"><span>رقم الموبايل</span>
+      <label class="field"><span data-i18n="form.name">الاسم</span>
+        <input type="text" name="name" id="bName" autocomplete="name" placeholder="اسمك الكريم" required data-i18n-attr="placeholder:form.namePh"></label>
+      <label class="field"><span data-i18n="form.phone">رقم الموبايل</span>
         <input type="tel" name="phone" id="bPhone" inputmode="tel" dir="ltr" autocomplete="tel" placeholder="01xxxxxxxxx" required></label>
-      <label class="field"><span>موضوع الاستشارة</span>
-        <textarea name="subject" id="bSubject" rows="3" placeholder="اكتب باختصار موضوع الاستشارة" required></textarea></label>
+      <label class="field"><span data-i18n="form.subject">موضوع الاستشارة</span>
+        <textarea name="subject" id="bSubject" rows="3" placeholder="اكتب باختصار موضوع الاستشارة" required data-i18n-attr="placeholder:form.subjectPh"></textarea></label>
       <input type="text" name="website" data-honeypot tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
       <p class="form-error" id="bookingError" role="alert"></p>
-      <button class="btn btn-gold btn-block" type="submit" id="bookingSubmit">تأكيد الحجز</button>
-      <p class="fine">الحجز مبدئي لحد ما يتم التأكيد على واتساب.</p>
+      <button class="btn btn-primary btn-block" type="submit" id="bookingSubmit" data-i18n="booking.submit">تأكيد الحجز</button>
+      <p class="fine" data-i18n="booking.fine">الحجز مبدئي لحد ما يتم التأكيد على واتساب.</p>
     </form>
     <div class="form-success" id="bookingSuccess" hidden>
-      <p class="big">تم إرسال طلب الحجز ✓</p>
+      <p class="big" data-i18n="booking.okTitle">تم إرسال طلب الحجز ✓</p>
       <p id="bookingSummary">—</p>
-      <a class="btn btn-wa btn-block" id="bookingWa" href="#" rel="noopener">أكّد على واتساب</a>
-      <button class="link-btn" type="button" data-close="bookingModal">إغلاق</button>
+      <a class="btn btn-wa btn-block" id="bookingWa" href="#" rel="noopener" data-i18n="booking.okWa">أكّد على واتساب</a>
+      <button class="link-btn" type="button" data-close="bookingModal" data-i18n="ui.close">إغلاق</button>
     </div>
   </div>
 </div>
