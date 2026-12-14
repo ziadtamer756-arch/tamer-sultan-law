@@ -102,6 +102,15 @@ const I18N = {
     's4.d': 'محاولة الحل قبل التصعيد للقضاء.',
     'services.cta': 'محتاج تستشير؟ احجز ميعاد أو كلّمنا على واتساب.',
     'services.wa': 'واتساب',
+    'nav.eservices': 'خدمات إلكترونية',
+    'es.eyebrow': 'خدمات إلكترونية',
+    'es.title': 'خدمات إلكترونية',
+    'es.sub': 'مستخرجات وخدمات بتتعمل أونلاين من غير ما تحتاج تيجي المكتب.',
+    'es1.t': 'المستخرجات',
+    'es1.d': 'شهادات ومستخرجات رسمية.',
+    'es2.t': 'خدمة تانية؟',
+    'es2.d': 'مش لاقي الخدمة اللي محتاجها؟ ابعتلنا على واتساب.',
+    'es.cta': 'اطلب خدمتك أونلاين أو اسأل على واتساب.',
     'hours.eyebrow': 'المواعيد',
     'hours.title': 'مواعيد العمل',
     'hours.sub': 'الاستشارات والزيارات بموعد مسبق، والتفاصيل على واتساب.',
@@ -250,6 +259,15 @@ const I18N = {
     's4.d': 'Trying to settle before going to court.',
     'services.cta': 'Need advice? Book a visit or message us on WhatsApp.',
     'services.wa': 'WhatsApp',
+    'nav.eservices': 'E-services',
+    'es.eyebrow': 'E-services',
+    'es.title': 'E-services',
+    'es.sub': 'Documents and services handled online, without coming to the office.',
+    'es1.t': 'Official extracts',
+    'es1.d': 'Certificates and official extracts.',
+    'es2.t': 'Something else?',
+    'es2.d': 'Cannot find the service you need? Message us on WhatsApp.',
+    'es.cta': 'Request your service online, or ask on WhatsApp.',
     'hours.eyebrow': 'Hours',
     'hours.title': 'Working hours',
     'hours.sub': 'Consultations and office visits are by appointment; details on WhatsApp.',
@@ -597,7 +615,7 @@ $('#bookingForm').addEventListener('submit', async (e) => {
 /* ---------- links, nav, animations ---------- */
 function wireLinks() {
   const link = waLink();
-  ['waHero', 'waStrip', 'waContact', 'waFab'].forEach(id => {
+  ['waHero', 'waStrip', 'waContact', 'waFab', 'waES'].forEach(id => {
     const el = document.getElementById(id);
     if (el) el.href = link;
   });
