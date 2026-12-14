@@ -371,3 +371,6 @@ a.contact-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-
 .about-photo img{width:100%;aspect-ratio:1/1.02;object-fit:cover;object-position:center 18%;display:block;border-bottom:1px solid var(--line)}
 @media (max-width:900px){.brand-logo{height:36px}.brand-text strong{font-size:.95rem}.hero-photo{max-width:360px;margin-inline:auto}}
 @media (max-width:560px){.brand-logo{height:32px}.brand-text{display:none}}
+
+/* honeypot */
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0;pointer-events:none;}

@@ -8,8 +8,11 @@ const CONFIG = {
   // رقم واتساب المحامي بصيغة دولية من غير + أو أصفار (مثال: 201012345678)
   whatsapp: '201097350227',
   waText: 'السلام عليكم أستاذ تامر، عايز أحجز استشارة قانونية.',
-  // رابط الـ Google Apps Script Web App (ينتهي بـ /exec)
-  apiUrl: 'PASTE_APPS_SCRIPT_URL_HERE',
+  // فورم جوجل اللي بيستقبل الاسم والرقم (الردود بتتحفظ في شيت خاص على حساب المكتب)
+  formAction: 'https://docs.google.com/forms/d/e/1FAIpQLSed-XBDt_A_h51Cga326ngpAMr3_BlPNNwZDchddoRkUCoaLQ/formResponse',
+  formName: 'entry.661313600',
+  formPhone: 'entry.937906679',
+  minFillMs: 3000,
   slots: ['10:00', '11:00', '12:00', '13:00', '14:00', '15:00', '16:00', '17:00', '18:00'],
   visitorDays: 30
 };
@@ -48,34 +51,17 @@ function waLink(text) {
 
 /* ---------- data send (JSONP, so we can read the reply) ---------- */
 function sendData(params) {
-  return new Promise((resolve, reject) => {
-    if (!CONFIG.apiUrl || CONFIG.apiUrl.indexOf('http') !== 0) {
-      resolve({ ok: false, offline: true });
-      return;
-    }
-    const cb = 'tfs_cb_' + Date.now() + '_' + Math.floor(Math.random() * 1e4);
-    const script = document.createElement('script');
-    let done = false;
-    const clean = () => {
-      delete window[cb];
-      script.remove();
-      clearTimeout(timer);
-    };
-    const timer = setTimeout(() => {
-      if (done) return;
-      done = true; clean(); reject(new Error('timeout'));
-    }, 12000);
-    window[cb] = (res) => {
-      if (done) return;
-      done = true; clean(); resolve(res || { ok: false });
-    };
-    const qs = Object.keys(params)
-      .filter(k => params[k] !== undefined && params[k] !== null && params[k] !== '')
-      .map(k => encodeURIComponent(k) + '=' + encodeURIComponent(params[k]))
-      .join('&');
-    script.src = CONFIG.apiUrl + (CONFIG.apiUrl.indexOf('?') === -1 ? '?' : '&') + qs + '&callback=' + cb;
-    script.onerror = () => { if (done) return; done = true; clean(); reject(new Error('network')); };
-    document.body.appendChild(script);
+  return new Promise((resolve) => {
+    if (!CONFIG.formAction) { resolve({ ok: false, offline: true }); return; }
+    const body = new URLSearchParams();
+    body.append(CONFIG.formName, params.name || '');
+    body.append(CONFIG.formPhone, params.phone || '');
+    fetch(CONFIG.formAction, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+      body: body.toString()
+    }).then(() => resolve({ ok: true })).catch(() => resolve({ ok: false, offline: true }));
   });
 }
 
@@ -85,6 +71,8 @@ function openModal(id) {
   const m = document.getElementById(id);
   if (!m) return;
   lastFocus = document.activeElement;
+  const f = m.querySelector('form');
+  if (f) f.dataset.openedAt = String(Date.now());
   m.classList.add('open');
   m.setAttribute('aria-hidden', 'false');
   document.body.style.overflow = 'hidden';
@@ -166,6 +154,15 @@ $$('[data-speak-btn]').forEach(btn => {
   });
 });
 
+/* ---------- anti-spam ---------- */
+function looksLikeSpam(formEl) {
+  const hp = formEl.querySelector('[data-honeypot]');
+  if (hp && hp.value.trim() !== '') return true;
+  const opened = Number(formEl.dataset.openedAt || 0);
+  if (opened && (Date.now() - opened) < CONFIG.minFillMs) return true;
+  return false;
+}
+
 /* ---------- welcome capture ---------- */
 const WELCOME_KEY = 'tfs_visitor_v1';
 function maybeWelcome() {
@@ -183,6 +180,7 @@ $('#welcomeForm').addEventListener('submit', async (e) => {
   if (name.length < 2) { err.textContent = 'اكتب اسمك من فضلك.'; return; }
   if (!validPhone(phone)) { err.textContent = 'رقم الموبايل مش صح — اكتبه بالشكل 01xxxxxxxxx.'; return; }
   if (!consent) { err.textContent = 'لازم توافق على حفظ البيانات.'; return; }
+  if (looksLikeSpam($('#welcomeForm'))) { err.textContent = 'جرّب تاني بعد لحظة.'; return; }
   const btn = $('#welcomeSubmit');
   btn.disabled = true; btn.textContent = 'جاري التسجيل...';
   let res = { ok: false };
@@ -240,6 +238,7 @@ $('#bookingForm').addEventListener('submit', async (e) => {
   if (name.length < 2) { err.textContent = 'اكتب اسمك.'; return; }
   if (!validPhone(phone)) { err.textContent = 'رقم الموبايل مش صح.'; return; }
   if (subject.length < 3) { err.textContent = 'اكتب موضوع الاستشارة.'; return; }
+  if (looksLikeSpam($('#bookingForm'))) { err.textContent = 'جرّب تاني بعد لحظة.'; return; }
   const btn = $('#bookingSubmit');
   btn.disabled = true; btn.textContent = 'جاري الإرسال...';
   let res = { ok: false };

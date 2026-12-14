@@ -250,8 +250,9 @@
         <input type="text" name="name" id="wName" autocomplete="name" placeholder="اسمك الكريم" required></label>
       <label class="field"><span>رقم الموبايل</span>
         <input type="tel" name="phone" id="wPhone" inputmode="tel" dir="ltr" autocomplete="tel" placeholder="01xxxxxxxxx" required></label>
+      <input type="text" name="website" data-honeypot tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
       <label class="consent"><input type="checkbox" id="wConsent" required>
-        <span>موافق إن بياناتي تتحفظ للتواصل بخصوص الاستشارات.</span></label>
+        <span>موافق إن اسمي ورقمي يتحفظوا للتواصل وحجز المواعيد فقط. البيانات بيشوفها مكتب المحامي بس، ومش بتتشارك مع أي طرف تاني.</span></label>
       <p class="form-error" id="welcomeError" role="alert"></p>
       <button class="btn btn-gold btn-block" type="submit" id="welcomeSubmit">تسجيل</button>
       <button class="link-btn" type="button" data-close="welcomeModal">بعدين</button>
@@ -280,6 +281,7 @@
         <input type="tel" name="phone" id="bPhone" inputmode="tel" dir="ltr" autocomplete="tel" placeholder="01xxxxxxxxx" required></label>
       <label class="field"><span>موضوع الاستشارة</span>
         <textarea name="subject" id="bSubject" rows="3" placeholder="اكتب باختصار موضوع الاستشارة" required></textarea></label>
+      <input type="text" name="website" data-honeypot tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
       <p class="form-error" id="bookingError" role="alert"></p>
       <button class="btn btn-gold btn-block" type="submit" id="bookingSubmit">تأكيد الحجز</button>
       <p class="fine">الحجز مبدئي لحد ما يتم التأكيد على واتساب.</p>
