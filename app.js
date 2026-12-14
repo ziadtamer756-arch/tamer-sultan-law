@@ -1,5 +1,5 @@
 /* ============================================================
-   موقع الأستاذ تامر فتحي سلطان
+   موقع المستشار تامر فتحي سلطان
    كل الإعدادات في مكان واحد تحت — تعديل رقم الواتساب أو رابط
    الفورم بيحصل من هنا بس.
    ============================================================ */
@@ -19,13 +19,13 @@ const CONFIG = {
 /* ---------- النصوص بالعربي والإنجليزي ---------- */
 const I18N = {
   ar: {
-    'meta.title': 'تامر فتحي سلطان | محامي — كوم الضبع، المنوفية',
-    'meta.desc': 'تامر فتحي سلطان — محامي بخبرة أكثر من 22 سنة في كوم الضبع، المنوفية. قضايا جنائية وأحوال شخصية ومدنية، ومنازعات ضريبية وتأمينات. احجز استشارة أو تواصل واتساب.',
-    'meta.ogtitle': 'الأستاذ تامر فتحي سلطان | محامي',
+    'meta.title': 'المستشار تامر فتحي سلطان | محامي — مركز الباجور، المنوفية',
+    'meta.desc': 'المستشار تامر فتحي سلطان — محامي بخبرة أكثر من 22 سنة في مركز الباجور، المنوفية. قضايا جنائية وأحوال شخصية ومدنية، ومنازعات ضريبية وتأمينات. احجز استشارة أو تواصل واتساب.',
+    'meta.ogtitle': 'المستشار تامر فتحي سلطان | محامي',
     'meta.ogdesc': 'استشارات قانونية وحجز مواعيد — تواصل واتساب أو احجز ميعاد أونلاين.',
-    'brand.name': 'تامر فتحي سلطان',
+    'brand.name': 'المستشار تامر فتحي سلطان',
     'brand.role': 'محامي',
-    'brand.alt': 'تامر فتحي سلطان — محامي',
+    'brand.alt': 'المستشار تامر فتحي سلطان — محامي',
     'nav.label': 'القائمة الرئيسية',
     'nav.about': 'نبذة',
     'nav.quotes': 'مبادئ قانونية',
@@ -58,7 +58,7 @@ const I18N = {
     'hero.p3': 'استشارة مباشرة على واتساب',
     'about.eyebrow': 'نبذة',
     'about.title': 'عن المكتب',
-    'about.p1': 'تامر فتحي سلطان، محامٍ من قرية كوم الضبع بمركز الباجور بمحافظة المنوفية، وله خبرة أكثر من 22 سنة في القضايا الجنائية والأحوال الشخصية والقضايا المدنية، إلى جانب المنازعات الضريبية ومنازعات التأمينات.',
+    'about.p1': 'المستشار تامر فتحي سلطان، محامٍ من قرية كوم الضبع بمركز الباجور بمحافظة المنوفية، وله خبرة أكثر من 22 سنة في القضايا الجنائية والأحوال الشخصية والقضايا المدنية، إلى جانب المنازعات الضريبية ومنازعات التأمينات.',
     'about.p2': 'الفكرة بسيطة: تفهم موقفك القانوني بلغة واضحة، وتعرف خطوتك الجاية قبل ما تبدأ، وتتابع قضيتك أول بأول.',
     'about.c1': 'أكثر من 22 سنة خبرة',
     'about.c2': 'قضايا جنائية وأحوال شخصية ومدنية',
@@ -201,18 +201,18 @@ const I18N = {
     'msg.noSpeech': 'المتصفح ده مش بيدعم النطق الصوتي',
     'msg.offline': 'التسجيل اتحفظ مبدئيًا على جهازك (الداتا لسه مش متوصلة).',
     'msg.offlineBooking': 'الطلب اتحفظ مبدئيًا (الداتا لسه مش متوصلة).',
-    'wa.text': 'السلام عليكم أستاذ تامر، عايز أحجز استشارة قانونية.',
-    'wa.book': 'السلام عليكم أستاذ تامر، أنا {name}. حجزت ميعاد استشارة يوم {day} الساعة {time}. الموضوع: {subject}.',
+    'wa.text': 'السلام عليكم مستشار تامر، عايز أحجز استشارة قانونية.',
+    'wa.book': 'السلام عليكم مستشار تامر، أنا {name}. حجزت ميعاد استشارة يوم {day} الساعة {time}. الموضوع: {subject}.',
     'summary': '{name} — يوم {day} الساعة {time}'
   },
   en: {
-    'meta.title': 'Tamer Fathy Sultan | Attorney at Law — Kom El-Dabaa, Menoufia',
-    'meta.desc': 'Tamer Fathy Sultan, attorney at law with over 22 years of experience in Kom El-Dabaa, Menoufia. Criminal, family and civil cases, tax and social-insurance disputes. Book a consultation or message on WhatsApp.',
-    'meta.ogtitle': 'Tamer Fathy Sultan | Attorney at Law',
+    'meta.title': 'Counselor Tamer Fathy Sultan | Attorney at Law — Bagour, Menoufia',
+    'meta.desc': 'Counselor Tamer Fathy Sultan, attorney at law with over 22 years of experience in Bagour, Menoufia. Criminal, family and civil cases, tax and social-insurance disputes. Book a consultation or message on WhatsApp.',
+    'meta.ogtitle': 'Counselor Tamer Fathy Sultan | Attorney at Law',
     'meta.ogdesc': 'Legal consultations and appointment booking — WhatsApp or book online.',
-    'brand.name': 'Tamer Fathy Sultan',
+    'brand.name': 'Counselor Tamer Fathy Sultan',
     'brand.role': 'Attorney at Law',
-    'brand.alt': 'Tamer Fathy Sultan — Attorney at Law',
+    'brand.alt': 'Counselor Tamer Fathy Sultan — Attorney at Law',
     'nav.label': 'Main menu',
     'nav.about': 'About',
     'nav.quotes': 'Principles',
@@ -245,7 +245,7 @@ const I18N = {
     'hero.p3': 'Direct consultation on WhatsApp',
     'about.eyebrow': 'About',
     'about.title': 'About the office',
-    'about.p1': 'Tamer Fathy Sultan is an attorney from Kom El-Dabaa village, Bagour, Menoufia, with over 22 years of experience in criminal, family and civil cases, as well as tax and social-insurance disputes.',
+    'about.p1': 'Counselor Tamer Fathy Sultan is an attorney from Kom El-Dabaa village, Bagour, Menoufia, with over 22 years of experience in criminal, family and civil cases, as well as tax and social-insurance disputes.',
     'about.p2': 'The idea is simple: you understand where you stand in plain language, you know your next step before you start, and you follow your case as it moves.',
     'about.c1': 'Over 22 years of experience',
     'about.c2': 'Criminal, family and civil cases',
@@ -388,8 +388,8 @@ const I18N = {
     'msg.noSpeech': 'This browser does not support speech',
     'msg.offline': 'Saved on your device for now (the data link is not connected yet).',
     'msg.offlineBooking': 'Request saved for now (the data link is not connected yet).',
-    'wa.text': 'Hello Mr. Tamer, I would like to book a legal consultation.',
-    'wa.book': 'Hello Mr. Tamer, I am {name}. I booked a consultation on {day} at {time}. Subject: {subject}.',
+    'wa.text': 'Hello Counselor Tamer, I would like to book a legal consultation.',
+    'wa.book': 'Hello Counselor Tamer, I am {name}. I booked a consultation on {day} at {time}. Subject: {subject}.',
     'summary': '{name} — {day} at {time}'
   }
 };
@@ -452,7 +452,7 @@ function applyLang(next, persist) {
   });
   document.title = t('meta.title');
   const lb = $('#langLabel');
-  if (lb) lb.textContent = lang === 'ar' ? 'EN' : 'عربي';
+  if (lb) lb.textContent = lang === 'ar' ? 'English' : 'العربية';
   const sel = $('#bTime');
   if (sel && sel.options.length) sel.options[0].textContent = t('slot.choose');
   wireLinks();

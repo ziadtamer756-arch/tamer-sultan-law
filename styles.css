@@ -377,11 +377,13 @@ a.contact-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-
 
 /* ---------- language toggle ---------- */
 .lang-toggle{
-  display:inline-flex;align-items:center;justify-content:center;min-width:44px;
-  background:rgba(79,146,230,.14);border:1px solid rgba(79,146,230,.55);color:#cfe0f7;
-  border-radius:999px;padding:.35rem .6rem;font-size:.8rem;font-weight:500;cursor:pointer;
-  font-family:var(--sans);transition:background .2s ease,transform .2s ease;
+  display:inline-flex;align-items:center;justify-content:center;gap:.3rem;min-width:52px;
+  background:linear-gradient(180deg,var(--blue-2),var(--blue));border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:999px;padding:.4rem .8rem;font-size:.82rem;font-weight:700;cursor:pointer;
+  font-family:var(--sans);box-shadow:0 6px 16px -8px rgba(27,86,164,.9);
+  transition:transform .2s ease,box-shadow .2s ease;
 }
+.lang-toggle:hover{transform:translateY(-1px);box-shadow:0 10px 20px -10px rgba(27,86,164,.95)}
 .lang-toggle:hover{background:rgba(79,146,230,.26);transform:translateY(-1px)}
 
 /* ---------- courts ---------- */
