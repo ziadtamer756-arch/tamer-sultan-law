@@ -421,3 +421,8 @@ a.contact-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-
 @media (max-width:900px){.loc-wrap{grid-template-columns:1fr}}
 
 section[id]{scroll-margin-top:78px}
+
+@media (max-width:560px){
+  .hero-photo img{aspect-ratio:1/1;object-position:center 30%}
+  .hero-actions .btn{flex:1 1 auto}
+}
