@@ -6,7 +6,7 @@
 const CONFIG = {
   demo: false,
   // رقم واتساب المحامي بصيغة دولية من غير + أو أصفار
-  whatsapp: '201097350227',
+  whatsapp: '201022110446',
   // فورم جوجل اللي بيستقبل الاسم والرقم (الردود بتتحفظ في شيت خاص على حساب المكتب)
   formAction: 'https://docs.google.com/forms/d/e/1FAIpQLSed-XBDt_A_h51Cga326ngpAMr3_BlPNNwZDchddoRkUCoaLQ/formResponse',
   formName: 'entry.661313600',
@@ -92,25 +92,8 @@ const I18N = {
     'services.eyebrow': 'الخدمات',
     'services.title': 'إيه اللي بنقدّمه',
     'services.sub': 'قايمة الخدمات مؤقتة لحد ما توصل التفاصيل.',
-    's1.t': 'استشارة قانونية',
-    's1.d': 'تعرف موقفك القانوني وخياراتك قبل أي خطوة.',
-    's2.t': 'متابعة قضية',
-    's2.d': 'تمثيل ومتابعة القضية أمام المحاكم.',
-    's3.t': 'مذكرة وطلب قانوني',
-    's3.d': 'تحرير المذكرات والطلبات والإخطارات.',
-    's4.t': 'تسوية ودية',
-    's4.d': 'محاولة الحل قبل التصعيد للقضاء.',
-    'services.cta': 'محتاج تستشير؟ احجز ميعاد أو كلّمنا على واتساب.',
     'services.wa': 'واتساب',
     'nav.eservices': 'خدمات إلكترونية',
-    'es.eyebrow': 'خدمات إلكترونية',
-    'es.title': 'خدمات إلكترونية',
-    'es.sub': 'مستخرجات وخدمات بتتعمل أونلاين من غير ما تحتاج تيجي المكتب.',
-    'es1.t': 'المستخرجات',
-    'es1.d': 'شهادات ومستخرجات رسمية.',
-    'es2.t': 'خدمة تانية؟',
-    'es2.d': 'مش لاقي الخدمة اللي محتاجها؟ ابعتلنا على واتساب.',
-    'es.cta': 'اطلب خدمتك أونلاين أو اسأل على واتساب.',
     'hours.eyebrow': 'المواعيد',
     'hours.title': 'مواعيد العمل',
     'hours.sub': 'الاستشارات والزيارات بموعد مسبق، والتفاصيل على واتساب.',
@@ -153,6 +136,41 @@ const I18N = {
     'booking.fine': 'الحجز مبدئي لحد ما يتم التأكيد على واتساب.',
     'booking.okTitle': 'تم إرسال طلب الحجز ✓',
     'booking.okWa': 'أكّد على واتساب',
+    'services.sub': 'اختار الخدمة اللي محتاجها، وهنكمّل معاك على واتساب المكتب.',
+    'services.ask': 'اطلب الخدمة',
+    's1.t': 'المستخرجات',
+    's1.d': 'شهادات ومستخرجات رسمية.',
+    's2.t': 'القضايا',
+    's2.d': 'متابعة وتمثيل القضايا أمام المحاكم.',
+    's3.t': 'تنظيم',
+    's3.d': 'للتفاصيل كلّمنا على واتساب.',
+    's4.t': 'خدمة تانية؟',
+    's4.d': 'مش لاقي الخدمة اللي محتاجها؟ ابعتلنا على واتساب.',
+    'es.eyebrow': 'خدمات إلكترونية',
+    'es.title': 'اطلب خدمتك أونلاين',
+    'es.sub': 'المستخرجات والقضايا وتنظيم — ابعت طلبك من هنا، والرسالة بتوصل للمكتب على واتساب جاهزة.',
+    'es.l1': 'طلب مستخرج أو شهادة رسمية',
+    'es.l2': 'متابعة قضية أو استشارة',
+    'es.l3': 'طلب توكيل — وفيه خانة للرقم القومي',
+    'es.cta': 'اطلب خدمة على واتساب',
+    'es.note': 'الرسالة بتوصل للمكتب على واتساب 01022110446.',
+    'svc.eyebrow': 'طلب خدمة',
+    'svc.title': 'اطلب خدمة',
+    'svc.sub': 'اختار الخدمة وسيب بياناتك، والرسالة هتتفتح على واتساب المكتب جاهزة للإرسال.',
+    'svc.type': 'نوع الخدمة',
+    'svc.o1': 'المستخرجات',
+    'svc.o2': 'القضايا',
+    'svc.o3': 'تنظيم',
+    'svc.o4': 'توكيل',
+    'svc.o5': 'خدمة تانية',
+    'svc.nid': 'الرقم القومي',
+    'svc.nidPh': '14 رقم',
+    'svc.nidNote': 'الرقم القومي بيتبعت للمكتب في رسالة واتساب لتجهيز التوكيل، وبيستخدم للغرض ده فقط. مش بيتحفظ على الموقع ولا في أي قاعدة بيانات.',
+    'svc.submit': 'افتح واتساب وابعت',
+    'err.nid': 'الرقم القومي لازم يكون 14 رقم.',
+    'msg.waOpen': 'افتح واتساب وابعت الرسالة للمكتب.',
+    'wa.service': 'طلب خدمة من الموقع\nالخدمة: {service}\nالاسم: {name}\nالموبايل: {phone}',
+    'wa.serviceNid': 'طلب خدمة من الموقع\nالخدمة: {service}\nالاسم: {name}\nالموبايل: {phone}\nالرقم القومي (لتجهيز التوكيل فقط): {nid}',
     'slot.choose': 'اختار الساعة',
     'err.name': 'اكتب اسمك من فضلك.',
     'err.phone': 'رقم الموبايل مش صح — اكتبه بالشكل 01xxxxxxxxx.',
@@ -249,25 +267,8 @@ const I18N = {
     'services.eyebrow': 'Services',
     'services.title': 'What we offer',
     'services.sub': 'This list is provisional until the details are confirmed.',
-    's1.t': 'Legal consultation',
-    's1.d': 'Understand your legal position and your options before any step.',
-    's2.t': 'Case follow-up',
-    's2.d': 'Representation and follow-up of the case before the courts.',
-    's3.t': 'Memos and legal requests',
-    's3.d': 'Drafting memos, requests and notices.',
-    's4.t': 'Settlement',
-    's4.d': 'Trying to settle before going to court.',
-    'services.cta': 'Need advice? Book a visit or message us on WhatsApp.',
     'services.wa': 'WhatsApp',
     'nav.eservices': 'E-services',
-    'es.eyebrow': 'E-services',
-    'es.title': 'E-services',
-    'es.sub': 'Documents and services handled online, without coming to the office.',
-    'es1.t': 'Official extracts',
-    'es1.d': 'Certificates and official extracts.',
-    'es2.t': 'Something else?',
-    'es2.d': 'Cannot find the service you need? Message us on WhatsApp.',
-    'es.cta': 'Request your service online, or ask on WhatsApp.',
     'hours.eyebrow': 'Hours',
     'hours.title': 'Working hours',
     'hours.sub': 'Consultations and office visits are by appointment; details on WhatsApp.',
@@ -310,6 +311,41 @@ const I18N = {
     'booking.fine': 'The booking is provisional until it is confirmed on WhatsApp.',
     'booking.okTitle': 'Booking request sent ✓',
     'booking.okWa': 'Confirm on WhatsApp',
+    'services.sub': 'Choose the service you need and we will continue with you on the office WhatsApp.',
+    'services.ask': 'Request this service',
+    's1.t': 'Official extracts',
+    's1.d': 'Certificates and official extracts.',
+    's2.t': 'Cases',
+    's2.d': 'Following up and representing cases before the courts.',
+    's3.t': 'Organisation',
+    's3.d': 'Message us on WhatsApp for the details.',
+    's4.t': 'Something else?',
+    's4.d': 'Cannot find the service you need? Message us on WhatsApp.',
+    'es.eyebrow': 'E-services',
+    'es.title': 'Request your service online',
+    'es.sub': 'Extracts, cases and organisation — send your request here and it arrives at the office on WhatsApp, ready to send.',
+    'es.l1': 'Request an official certificate or extract',
+    'es.l2': 'Case follow-up or a consultation',
+    'es.l3': 'Power of attorney — includes a national ID field',
+    'es.cta': 'Request a service on WhatsApp',
+    'es.note': 'The message goes to the office WhatsApp 01022110446.',
+    'svc.eyebrow': 'Service request',
+    'svc.title': 'Request a service',
+    'svc.sub': 'Choose the service and leave your details; WhatsApp will open with the message ready to send.',
+    'svc.type': 'Service',
+    'svc.o1': 'Official extracts',
+    'svc.o2': 'Cases',
+    'svc.o3': 'Organisation',
+    'svc.o4': 'Power of attorney',
+    'svc.o5': 'Something else',
+    'svc.nid': 'National ID number',
+    'svc.nidPh': '14 digits',
+    'svc.nidNote': 'The national ID is sent to the office in a WhatsApp message so the power of attorney can be prepared, and is used for that purpose only. It is not saved on the site or in any database.',
+    'svc.submit': 'Open WhatsApp and send',
+    'err.nid': 'The national ID must be 14 digits.',
+    'msg.waOpen': 'Open WhatsApp and send the message to the office.',
+    'wa.service': 'Service request from the website\nService: {service}\nName: {name}\nMobile: {phone}',
+    'wa.serviceNid': 'Service request from the website\nService: {service}\nName: {name}\nMobile: {phone}\nNational ID (for the power of attorney only): {nid}',
     'slot.choose': 'Choose a time',
     'err.name': 'Please write your name.',
     'err.phone': 'That mobile number is not right — write it as 01xxxxxxxxx.',
@@ -439,6 +475,16 @@ function closeModal(id) {
 document.addEventListener('click', (e) => {
   const closer = e.target.closest('[data-close]');
   if (closer) { closeModal(closer.getAttribute('data-close')); return; }
+  const svcOpener = e.target.closest('[data-open-service]');
+  if (svcOpener) {
+    e.preventDefault();
+    const v = svcOpener.getAttribute('data-open-service');
+    const sel = $('#svcType');
+    if (sel && v && Array.from(sel.options).some(o => o.value === v)) sel.value = v;
+    toggleNid();
+    openModal('serviceModal');
+    return;
+  }
   const opener = e.target.closest('[data-open-booking]');
   if (opener) {
     e.preventDefault();
@@ -610,6 +656,42 @@ $('#bookingForm').addEventListener('submit', async (e) => {
   } else {
     err.textContent = t('err.booking');
   }
+});
+
+/* ---------- service request (goes to WhatsApp only, nothing stored) ---------- */
+const SVC_KEYS = { 'المستخرجات': 'svc.o1', 'القضايا': 'svc.o2', 'تنظيم': 'svc.o3', 'توكيل': 'svc.o4', 'خدمة تانية': 'svc.o5' };
+function toggleNid() {
+  const wrap = $('#svcNidWrap'), type = $('#svcType'), nid = $('#svcNid');
+  if (!wrap || !type) return;
+  const isPOA = type.value === 'توكيل';
+  wrap.hidden = !isPOA;
+  if (nid && !isPOA) nid.value = '';
+}
+$('#svcType') && $('#svcType').addEventListener('change', toggleNid);
+
+$('#serviceForm') && $('#serviceForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const type = $('#svcType').value;
+  const name = $('#svcName').value.trim();
+  const phone = normalizePhone($('#svcPhone').value);
+  const nidEl = $('#svcNid');
+  const nid = nidEl ? nidEl.value.replace(/\D/g, '') : '';
+  const err = $('#svcError');
+  err.textContent = '';
+  if (name.length < 2) { err.textContent = t('err.name'); return; }
+  if (!validPhone(phone)) { err.textContent = t('err.phone'); return; }
+  const isPOA = type === 'توكيل';
+  if (isPOA && !/^\d{14}$/.test(nid)) { err.textContent = t('err.nid'); return; }
+  const label = t(SVC_KEYS[type] || 'svc.o5');
+  const msg = isPOA
+    ? t('wa.serviceNid', { service: label, name: name, phone: phone, nid: nid })
+    : t('wa.service', { service: label, name: name, phone: phone });
+  window.open(waLink(msg), '_blank', 'noopener');
+  if (nidEl) nidEl.value = '';
+  $('#serviceForm').reset();
+  toggleNid();
+  closeModal('serviceModal');
+  toast(t('msg.waOpen'));
 });
 
 /* ---------- links, nav, animations ---------- */

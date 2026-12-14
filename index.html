@@ -186,42 +186,33 @@
     <div class="wrap">
       <div class="section-head" data-reveal>
         <p class="eyebrow" data-i18n="services.eyebrow">الخدمات</p>
-        <h2 data-i18n="services.title">إيه اللي بنقدّمه</h2>
-        <p class="section-sub" data-i18n="services.sub">قايمة الخدمات مؤقتة لحد ما توصل التفاصيل.</p>
+        <h2 data-i18n="services.title">الخدمات</h2>
+        <p class="section-sub" data-i18n="services.sub">اختار الخدمة اللي محتاجها، وهنكمّل معاك على واتساب المكتب.</p>
       </div>
-      <div class="services">
-        <div class="service" data-reveal><h3 data-i18n="s1.t">استشارة قانونية</h3><p data-i18n="s1.d">تعرف موقفك القانوني وخياراتك قبل أي خطوة.</p></div>
-        <div class="service" data-reveal data-delay="1"><h3 data-i18n="s2.t">متابعة قضية</h3><p data-i18n="s2.d">تمثيل ومتابعة القضية أمام المحاكم.</p></div>
-        <div class="service" data-reveal data-delay="2"><h3 data-i18n="s3.t">مذكرة وطلب قانوني</h3><p data-i18n="s3.d">تحرير المذكرات والطلبات والإخطارات.</p></div>
-        <div class="service" data-reveal data-delay="3"><h3 data-i18n="s4.t">تسوية ودية</h3><p data-i18n="s4.d">محاولة الحل قبل التصعيد للقضاء.</p></div>
-      </div>
-      <div class="cta-strip" data-reveal>
-        <p data-i18n="services.cta">محتاج تستشير؟ احجز ميعاد أو كلّمنا على واتساب.</p>
-        <div class="cta-strip-actions">
-          <button class="btn btn-primary" type="button" data-open-booking data-i18n="ui.book">احجز ميعاد</button>
-          <a class="btn btn-wa-ghost" id="waStrip" href="#" rel="noopener" data-i18n="services.wa">واتساب</a>
-        </div>
+      <div class="cards">
+        <article class="card" data-reveal><div class="card-ico" aria-hidden="true">📄</div><h3 data-i18n="s1.t">المستخرجات</h3><p data-i18n="s1.d">شهادات ومستخرجات رسمية.</p><button class="btn btn-outline btn-sm card-btn" type="button" data-open-service="المستخرجات" data-i18n="services.ask">اطلب الخدمة</button></article>
+        <article class="card" data-reveal data-delay="1"><div class="card-ico" aria-hidden="true">⚖️</div><h3 data-i18n="s2.t">القضايا</h3><p data-i18n="s2.d">متابعة وتمثيل القضايا أمام المحاكم.</p><button class="btn btn-outline btn-sm card-btn" type="button" data-open-service="القضايا" data-i18n="services.ask">اطلب الخدمة</button></article>
+        <article class="card" data-reveal data-delay="2"><div class="card-ico" aria-hidden="true">🗂️</div><h3 data-i18n="s3.t">تنظيم</h3><p data-i18n="s3.d">للتفاصيل كلّمنا على واتساب.</p><button class="btn btn-outline btn-sm card-btn" type="button" data-open-service="تنظيم" data-i18n="services.ask">اطلب الخدمة</button></article>
+        <article class="card" data-reveal data-delay="3"><div class="card-ico" aria-hidden="true">➕</div><h3 data-i18n="s4.t">خدمة تانية؟</h3><p data-i18n="s4.d">مش لاقي الخدمة اللي محتاجها؟ ابعتلنا على واتساب.</p><button class="btn btn-outline btn-sm card-btn" type="button" data-open-service="خدمة تانية" data-i18n="services.ask">اطلب الخدمة</button></article>
       </div>
     </div>
   </section>
 
   <section class="section section-alt" id="eservices">
-    <div class="wrap">
-      <div class="section-head" data-reveal>
+    <div class="wrap es-wrap" data-reveal>
+      <div class="es-copy">
         <p class="eyebrow" data-i18n="es.eyebrow">خدمات إلكترونية</p>
-        <h2 data-i18n="es.title">خدمات إلكترونية</h2>
-        <p class="section-sub" data-i18n="es.sub">مستخرجات وخدمات بتتعمل أونلاين من غير ما تحتاج تيجي المكتب.</p>
+        <h2 data-i18n="es.title">اطلب خدمتك أونلاين</h2>
+        <p class="section-sub" data-i18n="es.sub">المستخرجات والقضايا وتنظيم — ابعت طلبك من هنا، والرسالة بتوصل للمكتب على واتساب جاهزة.</p>
+        <ul class="checks">
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-i18n="es.l1">طلب مستخرج أو شهادة رسمية</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-i18n="es.l2">متابعة قضية أو استشارة</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span> <span data-i18n="es.l3">طلب توكيل — وفيه خانة للرقم القومي</span></li>
+        </ul>
       </div>
-      <div class="cards">
-        <article class="card" data-reveal><div class="card-ico" aria-hidden="true">📄</div><h3 data-i18n="es1.t">المستخرجات</h3><p data-i18n="es1.d">شهادات ومستخرجات رسمية.</p></article>
-        <!-- زوّد أي خدمة إلكترونية تانية هنا بنفس الشكل -->
-        <article class="card" data-reveal data-delay="1"><div class="card-ico" aria-hidden="true">➕</div><h3 data-i18n="es2.t">خدمة تانية؟</h3><p data-i18n="es2.d">مش لاقي الخدمة اللي محتاجها؟ ابعتلنا على واتساب.</p></article>
-      </div>
-      <div class="cta-strip" data-reveal>
-        <p data-i18n="es.cta">اطلب خدمتك أونلاين أو اسأل على واتساب.</p>
-        <div class="cta-strip-actions">
-          <a class="btn btn-wa-ghost" id="waES" href="#" rel="noopener" data-i18n="services.wa">واتساب</a>
-        </div>
+      <div class="es-action">
+        <button class="btn btn-wa btn-block" type="button" data-open-service="" data-i18n="es.cta">اطلب خدمة على واتساب</button>
+        <p class="fine" data-i18n="es.note">الرسالة بتوصل للمكتب على واتساب 01022110446.</p>
       </div>
     </div>
   </section>
@@ -253,7 +244,7 @@
         <a class="contact-card" id="waContact" href="#" rel="noopener" data-reveal>
           <span class="contact-ico" aria-hidden="true">💬</span>
           <span class="contact-label" data-i18n="contact.wa">واتساب</span>
-          <span class="contact-value" dir="ltr">01097350227</span>
+          <span class="contact-value" dir="ltr">01022110446</span>
         </a>
         <a class="contact-card" id="telContact" href="tel:+201022110446" data-reveal data-delay="1">
           <span class="contact-ico" aria-hidden="true">📞</span>
@@ -350,6 +341,35 @@
       <a class="btn btn-wa btn-block" id="bookingWa" href="#" rel="noopener" data-i18n="booking.okWa">أكّد على واتساب</a>
       <button class="link-btn" type="button" data-close="bookingModal" data-i18n="ui.close">إغلاق</button>
     </div>
+  </div>
+</div>
+
+<div class="modal" id="serviceModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="serviceTitle">
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close="serviceModal" aria-label="إغلاق" data-i18n-attr="aria-label:ui.close">×</button>
+    <p class="eyebrow" data-i18n="svc.eyebrow">طلب خدمة</p>
+    <h2 id="serviceTitle" data-i18n="svc.title">اطلب خدمة</h2>
+    <p class="modal-sub" data-i18n="svc.sub">اختار الخدمة وسيب بياناتك، والرسالة هتتفتح على واتساب المكتب جاهزة للإرسال.</p>
+    <form id="serviceForm" novalidate>
+      <label class="field"><span data-i18n="svc.type">نوع الخدمة</span>
+        <select name="service" id="svcType">
+          <option value="المستخرجات" data-i18n="svc.o1">المستخرجات</option>
+          <option value="القضايا" data-i18n="svc.o2">القضايا</option>
+          <option value="تنظيم" data-i18n="svc.o3">تنظيم</option>
+          <option value="توكيل" data-i18n="svc.o4">توكيل</option>
+        </select></label>
+      <label class="field"><span data-i18n="form.name">الاسم</span>
+        <input type="text" name="name" id="svcName" autocomplete="name" placeholder="اسمك الكريم" required data-i18n-attr="placeholder:form.namePh"></label>
+      <label class="field"><span data-i18n="form.phone">رقم الموبايل</span>
+        <input type="tel" name="phone" id="svcPhone" inputmode="tel" dir="ltr" autocomplete="tel" placeholder="01xxxxxxxxx" required></label>
+      <div id="svcNidWrap" hidden>
+        <label class="field"><span data-i18n="svc.nid">الرقم القومي</span>
+          <input type="text" name="nid" id="svcNid" inputmode="numeric" dir="ltr" maxlength="14" placeholder="14 رقم" data-i18n-attr="placeholder:svc.nidPh"></label>
+        <p class="fine" data-i18n="svc.nidNote">الرقم القومي بيتبعت للمكتب في رسالة واتساب لتجهيز التوكيل، وبيستخدم للغرض ده فقط. مش بيتحفظ على الموقع ولا في أي قاعدة بيانات.</p>
+      </div>
+      <p class="form-error" id="svcError" role="alert"></p>
+      <button class="btn btn-wa btn-block" type="submit" id="svcSubmit" data-i18n="svc.submit">افتح واتساب وابعت</button>
+    </form>
   </div>
 </div>
 
