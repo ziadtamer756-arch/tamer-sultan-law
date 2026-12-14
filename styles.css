@@ -1,13 +1,13 @@
 :root{
-  --navy:#0b1a2b;
-  --navy-2:#10243a;
-  --navy-3:#16304c;
+  --navy:#121214;
+  --navy-2:#1b1b1f;
+  --navy-3:#26262c;
   --gold:#c9a34a;
   --gold-2:#e8cd85;
   --gold-soft:rgba(201,163,74,.14);
   --cream:#faf7f0;
   --paper:#fffdf8;
-  --ink:#14202e;
+  --ink:#1a1a1d;
   --muted:#5d6b7a;
   --line:rgba(11,26,43,.12);
   --wa:#1faa53;
@@ -114,7 +114,7 @@ p{margin:0 0 1em}
   background:
     radial-gradient(60% 70% at 85% 0%,rgba(201,163,74,.28),transparent 60%),
     radial-gradient(50% 60% at 10% 100%,rgba(201,163,74,.14),transparent 65%),
-    linear-gradient(160deg,#0b1a2b 0%,#0e2338 55%,#08131f 100%);
+    linear-gradient(160deg,#101012 0%,#1a1a1f 55%,#0b0b0d 100%);
 }
 .hero-bg::after{
   content:'';position:absolute;inset:0;
@@ -359,3 +359,15 @@ a.contact-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-
   .sound-toggle span.lbl{display:none}
   .brand-text strong{font-size:.95rem}
 }
+
+
+/* ---------- brand logos & photos ---------- */
+.brand-logo{height:42px;width:auto;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+.footer-logo{height:58px;width:auto;display:block}
+.hero-photo{margin:0;position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(201,163,74,.5);box-shadow:0 30px 60px -30px rgba(0,0,0,.85)}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 22%;display:block}
+.hero-photo::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
+.about-photo{margin:0}
+.about-photo img{width:100%;aspect-ratio:1/1.02;object-fit:cover;object-position:center 18%;display:block;border-bottom:1px solid var(--line)}
+@media (max-width:900px){.brand-logo{height:36px}.brand-text strong{font-size:.95rem}.hero-photo{max-width:360px;margin-inline:auto}}
+@media (max-width:560px){.brand-logo{height:32px}.brand-text{display:none}}
