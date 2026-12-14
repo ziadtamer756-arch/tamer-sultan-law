@@ -57,7 +57,7 @@ const I18N = {
     'qa.wa': 'واتساب',
     'qa.waBtn': 'ابعت واتساب',
     'qa.msg': 'رسائل',
-    'qa.msgBtn': 'إيميل المكتب',
+    'qa.msgBtn': 'إيميل للتواصل',
     'hero.p1': 'أكثر من 22 سنة خبرة',
     'hero.p2': 'شبين الكوم والاستئناف والنقض',
     'hero.p3': 'استشارة مباشرة على واتساب',
@@ -124,7 +124,7 @@ const I18N = {
     'contact.title': 'بيانات التواصل',
     'contact.wa': 'واتساب',
     'contact.tel': 'تليفون',
-    'contact.email': 'البريد الإلكتروني',
+    'contact.email': 'البريد الإلكتروني — للتواصل',
     'contact.addrLabel': 'العنوان',
     'contact.addr': 'قرية كوم الضبع، بجوار مسجد الفتوح، مركز الباجور، محافظة المنوفية',
     'contact.bookLabel': 'حجز ميعاد',
@@ -180,11 +180,11 @@ const I18N = {
     'svc.o3': 'تنظيم',
     'svc.o4': 'توكيل',
     'svc.o5': 'خدمة تانية',
-    'svc.nid': 'الرقم القومي',
+    'svc.nid': 'الرقم القومي (اختياري)',
     'svc.nidPh': '14 رقم',
-    'svc.nidNote': 'الرقم القومي بيتبعت للمكتب في رسالة واتساب لتجهيز التوكيل، وبيستخدم للغرض ده فقط. مش بيتحفظ على الموقع ولا في أي قاعدة بيانات.',
+    'svc.nidNote': 'البيانات دي بتوصل لمكتب المستشار بس، عن طريق رسالة واتساب، ومش بتتخزن على الموقع ولا في أي قاعدة بيانات.',
     'svc.submit': 'افتح واتساب وابعت',
-    'err.nid': 'الرقم القومي لازم يكون 14 رقم.',
+    'err.nid': 'الرقم القومي لازم يكون 14 رقم، أو سيبه فاضي.',
     'msg.waOpen': 'افتح واتساب وابعت الرسالة للمكتب.',
     'wa.service': 'طلب خدمة من الموقع\nالخدمة: {service}\nالاسم: {name}\nالموبايل: {phone}',
     'wa.serviceNid': 'طلب خدمة من الموقع\nالخدمة: {service}\nالاسم: {name}\nالموبايل: {phone}\nالرقم القومي (لتجهيز التوكيل فقط): {nid}',
@@ -249,7 +249,7 @@ const I18N = {
     'qa.wa': 'WhatsApp',
     'qa.waBtn': 'Send WhatsApp',
     'qa.msg': 'Messages',
-    'qa.msgBtn': 'Office email',
+    'qa.msgBtn': 'Email us',
     'hero.p1': 'Over 22 years of experience',
     'hero.p2': 'Shebin El-Kom, appeal and cassation courts',
     'hero.p3': 'Direct consultation on WhatsApp',
@@ -316,7 +316,7 @@ const I18N = {
     'contact.title': 'Contact details',
     'contact.wa': 'WhatsApp',
     'contact.tel': 'Phone',
-    'contact.email': 'Email',
+    'contact.email': 'Email — for contact',
     'contact.addrLabel': 'Address',
     'contact.addr': 'Kom El-Dabaa village, next to Al-Futuh Mosque, Bagour, Menoufia',
     'contact.bookLabel': 'Booking',
@@ -374,9 +374,9 @@ const I18N = {
     'svc.o5': 'Something else',
     'svc.nid': 'National ID number',
     'svc.nidPh': '14 digits',
-    'svc.nidNote': 'The national ID is sent to the office in a WhatsApp message so the power of attorney can be prepared, and is used for that purpose only. It is not saved on the site or in any database.',
+    'svc.nidNote': 'These details go only to the office, through a WhatsApp message, and are not stored on the site or in any database.',
     'svc.submit': 'Open WhatsApp and send',
-    'err.nid': 'The national ID must be 14 digits.',
+    'err.nid': 'The national ID must be 14 digits, or leave it empty.',
     'msg.waOpen': 'Open WhatsApp and send the message to the office.',
     'wa.service': 'Service request from the website\nService: {service}\nName: {name}\nMobile: {phone}',
     'wa.serviceNid': 'Service request from the website\nService: {service}\nName: {name}\nMobile: {phone}\nNational ID (for the power of attorney only): {nid}',
@@ -715,9 +715,9 @@ $('#serviceForm') && $('#serviceForm').addEventListener('submit', (e) => {
   if (name.length < 2) { err.textContent = t('err.name'); return; }
   if (!validPhone(phone)) { err.textContent = t('err.phone'); return; }
   const isPOA = type === 'توكيل';
-  if (isPOA && !/^\d{14}$/.test(nid)) { err.textContent = t('err.nid'); return; }
+  if (isPOA && nid && !/^\d{14}$/.test(nid)) { err.textContent = t('err.nid'); return; }
   const label = t(SVC_KEYS[type] || 'svc.o5');
-  const msg = isPOA
+  const msg = (isPOA && nid)
     ? t('wa.serviceNid', { service: label, name: name, phone: phone, nid: nid })
     : t('wa.service', { service: label, name: name, phone: phone });
   window.open(waLink(msg), '_blank', 'noopener');
