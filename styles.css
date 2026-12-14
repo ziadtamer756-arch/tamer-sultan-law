@@ -402,3 +402,20 @@ a.contact-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-
 .es-wrap{display:grid;grid-template-columns:1.4fr .8fr;gap:2rem;align-items:center}
 .es-action{display:flex;flex-direction:column;gap:.6rem;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
 @media (max-width:900px){.es-wrap{grid-template-columns:1fr}}
+
+/* ---------- location ---------- */
+.loc-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.loc-addr{font-size:1.02rem;color:var(--ink);margin:0 0 1.2rem}
+.loc-map{
+  position:relative;min-height:240px;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  background:
+    radial-gradient(circle at 30% 30%,rgba(27,86,164,.14),transparent 55%),
+    repeating-linear-gradient(0deg,rgba(11,26,43,.07) 0 1px,transparent 1px 34px),
+    repeating-linear-gradient(90deg,rgba(11,26,43,.07) 0 1px,transparent 1px 34px),
+    linear-gradient(160deg,#eaf1fa,#f7fafd);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;padding:1.2rem;text-align:center;
+}
+.loc-pin{font-size:2.2rem;filter:drop-shadow(0 6px 10px rgba(11,26,43,.25))}
+.loc-map-label{font-size:.9rem;color:#33465e;max-width:22ch}
+@media (max-width:900px){.loc-wrap{grid-template-columns:1fr}}
