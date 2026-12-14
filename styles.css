@@ -419,3 +419,5 @@ a.contact-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-
 .loc-pin{font-size:2.2rem;filter:drop-shadow(0 6px 10px rgba(11,26,43,.25))}
 .loc-map-label{font-size:.9rem;color:#33465e;max-width:22ch}
 @media (max-width:900px){.loc-wrap{grid-template-columns:1fr}}
+
+section[id]{scroll-margin-top:78px}
