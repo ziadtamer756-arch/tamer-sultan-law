@@ -372,7 +372,7 @@ const I18N = {
     'svc.o3': 'Organisation',
     'svc.o4': 'Power of attorney',
     'svc.o5': 'Something else',
-    'svc.nid': 'National ID number',
+    'svc.nid': 'National ID number (optional)',
     'svc.nidPh': '14 digits',
     'svc.nidNote': 'These details go only to the office, through a WhatsApp message, and are not stored on the site or in any database.',
     'svc.submit': 'Open WhatsApp and send',
