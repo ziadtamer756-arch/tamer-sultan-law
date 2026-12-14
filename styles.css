@@ -426,3 +426,16 @@ section[id]{scroll-margin-top:78px}
   .hero-photo img{aspect-ratio:1/1;object-position:center 30%}
   .hero-actions .btn{flex:1 1 auto}
 }
+
+/* ---------- quick actions (call / whatsapp / email) ---------- */
+.quick-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:0 0 1.6rem}
+.qa{display:flex;flex-direction:column;gap:.35rem;min-width:0}
+.qa-label{font-size:.74rem;letter-spacing:.14em;color:#9fb4cd;text-transform:uppercase}
+.qa .btn{padding:.7rem .6rem;font-size:.86rem;border-radius:10px;width:100%}
+.btn-qa{background:rgba(255,255,255,.08);color:#eaf1fb;border-color:rgba(255,255,255,.22)}
+.btn-qa:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.35)}
+@media (max-width:560px){
+  .quick-actions{gap:.5rem}
+  .qa .btn{font-size:.78rem;padding:.65rem .4rem}
+  .qa-label{font-size:.68rem}
+}
